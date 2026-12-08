@@ -1,0 +1,206 @@
+<title>Zane's Morning Brief</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Tuesday, December 8, 2026: AI labs publish speedometers, Nvidia's control lapse, Blue Origin's $10B round, two vibe-coding shutdowns, and Ruth Handler.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@500;600;700&display=swap">
+<style>
+/* VOICE work: a daily broadsheet for one reader
+   IDEA a printed front page: masthead, lead story across the top, columns below, a feature box
+   PICTURE the lead story set large with a two-dial "speedometer" figure
+   COLOUR white newsprint, black ink, press red for flags and rules
+   TYPE DM Serif Display + Source Serif 4, Inter for small labels
+   LAYOUT laptop: masthead, lead with figure beside, then 2-col story grid; phone: one column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#111111,#ededed);--soft:light-dark(#444444,#b9b9b9);--faint:light-dark(#757575,#8d8d8d);--rule:light-dark(#d9d9d9,#333333);--red:light-dark(#c8102e,#ff5a6e);--panel:light-dark(#f4f4f2,#1c1c1c)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+a{color:inherit}
+.mast{padding-block:28px 0;border-bottom:4px solid var(--ink)}
+.mast-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font:600 13px/1.4 Inter,sans-serif;color:var(--soft)}
+.mast h1{font:400 clamp(44px,8vw,92px)/1 "DM Serif Display",Georgia,serif;letter-spacing:-.02em;margin:10px 0 14px}
+.mast-bar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--ink);padding-block:8px;font:600 13px/1.4 Inter,sans-serif}
+.mast-bar span:first-child{color:var(--red)}
+.lead{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;padding-block:32px;border-bottom:1px solid var(--ink)}
+.flag{font:700 13px/1.3 Inter,sans-serif;color:var(--red);margin:0 0 8px}
+.lead h2{font:400 clamp(32px,4.4vw,50px)/1.05 "DM Serif Display",Georgia,serif;letter-spacing:-.01em;margin:0 0 16px}
+.lead p{margin:0 0 14px;color:var(--soft);max-width:66ch}
+.lead p:first-of-type{color:var(--ink)}
+.src{font:600 13px/1.4 Inter,sans-serif;text-underline-offset:3px}
+.src a{text-decoration-color:var(--red)}
+.dials{background:var(--panel);padding:22px;display:flex;flex-direction:column;gap:12px}
+.dials h3{font:600 15px/1.3 Inter,sans-serif;margin:0}
+.dials .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dial{text-align:center}
+.dial svg{width:100%;height:auto;display:block}
+.dial b{display:block;font:700 14px/1.3 Inter,sans-serif}
+.dial small{display:block;font:500 13px/1.35 Inter,sans-serif;color:var(--faint)}
+.dials p{font-size:15px;color:var(--soft);margin:0}
+.sec{padding-block:34px 8px}
+.sec-head{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:4px}
+.sec-head h2{font:400 30px/1.1 "DM Serif Display",Georgia,serif;margin:0}
+.sec-head span{font:600 13px/1.3 Inter,sans-serif;color:var(--faint)}
+.note{font:500 14px/1.5 Inter,sans-serif;color:var(--faint);margin:10px 0 0;padding-left:10px;border-left:2px solid var(--red)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px}
+.story{padding-block:22px;border-bottom:1px solid var(--rule)}
+.story h3{font:400 25px/1.15 "DM Serif Display",Georgia,serif;margin:0 0 10px}
+.story p{margin:0 0 12px;color:var(--soft)}
+.date{font:600 13px/1.3 Inter,sans-serif;color:var(--red);margin:0 0 6px}
+.feature{margin-block:34px 10px;border-top:4px solid var(--ink);border-bottom:1px solid var(--ink);padding-block:26px}
+.feature h2{font:400 clamp(32px,4vw,46px)/1.08 "DM Serif Display",Georgia,serif;margin:0 0 10px}
+.dek{font-style:italic;color:var(--soft);font-size:19px;margin:0 0 20px;max-width:60ch}
+.cols{columns:2 340px;column-gap:44px}
+.cols p{margin:0 0 14px;break-inside:avoid-column}
+.cols p:first-child::first-letter{font:400 64px/.8 "DM Serif Display",Georgia,serif;float:left;padding:6px 8px 0 0;color:var(--red)}
+blockquote{margin:6px 0 18px;padding:14px 0;border-block:1px solid var(--rule);font:400 24px/1.25 "DM Serif Display",Georgia,serif;break-inside:avoid}
+blockquote cite{display:block;font:600 13px/1.4 Inter,sans-serif;font-style:normal;color:var(--faint);margin-top:8px}
+footer{padding-block:24px 48px;font:500 13px/1.5 Inter,sans-serif;color:var(--faint)}
+@media(max-width:820px){.lead{grid-template-columns:1fr;gap:24px}.grid{grid-template-columns:1fr}}
+</style>
+
+<div class="wrap">
+  <header class="mast">
+    <div class="mast-top"><span>Vol. I · No. 3</span><span>Compiled overnight for one reader</span></div>
+    <h1>Zane's Morning Brief</h1>
+    <div class="mast-bar"><span>Tuesday, December 8, 2026</span><span>Tech &amp; AI · Startups · Venture · Founder</span></div>
+  </header>
+
+  <section class="lead">
+    <div>
+      <p class="flag">Lead story · AI safety</p>
+      <h2>OpenAI and Anthropic now publish how fast their AI is improving, but can't agree on when to brake</h2>
+      <p>On Friday, Anthropic co-founder and chief science officer Jared Kaplan published internal figures tracking how quickly the company's models are advancing. It's the kind of data labs normally guard closely. The post followed OpenAI chief scientist Jakub Pachocki's November 22 essay, which shared OpenAI's own "speedometer." Kaplan called OpenAI's disclosure a "valuable contribution" and said he wants shared pacing measures, adding that "the scales cannot be compared, but the patterns can."</p>
+      <p>Each lab measures progress differently, so the readings don't translate into one number. Anthropic considers OpenAI's indicator easy to game, and Kaplan argues that pretraining loss shouldn't be the main trigger for development limits. Google hasn't released anything comparable. Former OpenAI researcher Daniel Kokotajlo called the effort "too little," arguing that it won't slow anything by more than a few months without Google. It still matters: this is the first public instrument panel for the "slow down" debate that Amodei, Hassabis and Altman have all joined this autumn. Without one, a coordinated pause would have no shared definition of "too fast."</p>
+      <p class="src"><a href="https://www.france24.com/en/live-news/20261208-openai-and-anthropic-unveil-ai-speedometers-but-no-brakes" target="_blank" rel="noopener">AFP via France 24 →</a> &nbsp; <a href="https://www.fastcompany.com/91654551/anthropic-reveals-a-closely-guarded-metric-in-the-push-to-slow-down-ai" target="_blank" rel="noopener">Fast Company →</a></p>
+    </div>
+    <aside class="dials" aria-label="Two speedometers, different scales">
+      <h3>Two speedometers, two different scales</h3>
+      <div class="row">
+        <div class="dial">
+          <svg viewBox="0 0 120 74" aria-hidden="true"><path d="M10 64 A50 50 0 0 1 110 64" fill="none" stroke="var(--rule)" stroke-width="10"/><path d="M10 64 A50 50 0 0 1 92 30" fill="none" stroke="var(--ink)" stroke-width="10"/><line x1="60" y1="64" x2="92" y2="34" stroke="var(--red)" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="64" r="5" fill="var(--red)"/></svg>
+          <b>OpenAI</b><small>Pachocki essay, Nov 22</small>
+        </div>
+        <div class="dial">
+          <svg viewBox="0 0 120 74" aria-hidden="true"><path d="M10 64 A50 50 0 0 1 110 64" fill="none" stroke="var(--rule)" stroke-width="10" stroke-dasharray="4 3"/><path d="M10 64 A50 50 0 0 1 78 17" fill="none" stroke="var(--ink)" stroke-width="10" stroke-dasharray="4 3"/><line x1="60" y1="64" x2="76" y2="22" stroke="var(--red)" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="64" r="5" fill="var(--red)"/></svg>
+          <b>Anthropic</b><small>Kaplan post, Dec 4</small>
+        </div>
+        </div>
+      <p>Illustrative only. The labs' readings use different units and can't be compared directly. Google DeepMind has published no dial.</p>
+    </aside>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><h2>Tech &amp; AI</h2><span>Five more stories</span></div>
+    <p class="note">It was a quiet weekend. Several items below are dated Dec 3–5, slightly outside the 48-hour window, and are included because they're still developing.</p>
+    <div class="grid">
+      <article class="story">
+        <p class="date">Dec 4–7 · Markets &amp; governance</p>
+        <h3>Nvidia admits "material weaknesses" in its controls, and the DOJ opens a probe into Alice Huang</h3>
+        <p>Nvidia missed its quarterly 10-Q deadline and disclosed material weaknesses in internal control over financial reporting. The filing says senior management failed to set an appropriate "tone at the top," didn't report relationships as policy requires, and let hotline complaints go unescalated. The trigger is the board's independent investigation into Jensen Huang's relationship with a former executive of Megaspeed International, which also covers possible export-control violations. Shares closed at $138.81 on December 4, down 7.8%. On Sunday, CBS reported that the Justice Department is investigating Alice Huang over possible foreign-agent violations. Attorney General Todd Blanche said prosecutors currently have no evidence that Nvidia or Huang committed a crime.</p>
+        <p>Watch two dates. The extended 10-Q deadline is tomorrow, December 9, and Senate Banking Chair Tim Scott's records deadline is December 10. The world's most important AI supplier now has a governance problem as well as a supply problem.</p>
+        <p class="src"><a href="https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q" target="_blank" rel="noopener">Axios →</a> &nbsp; <a href="https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html" target="_blank" rel="noopener">CNBC →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">This week · Research</p>
+        <h3>DeepMind machine-formalizes about 25,000 papers in Lean and flags 1,109 with possible problems</h3>
+        <p>Google DeepMind quietly released "Formal Papers," a public GitHub collection of AI-generated Lean 4 formalizations of roughly 25,000–28,000 math and computer-science papers (reported counts vary), mostly permissively licensed arXiv preprints. None of the proofs use Lean's "sorry" escape hatch, so the Lean kernel checks every one. About 4% (1,109 papers) carry a "Refuted Key Results" section where the formal version didn't match the paper's claim. DeepMind stresses that these flags aren't verdicts: many come from hidden assumptions, omitted conventions or translation errors.</p>
+        <p>This is AI checking published science at a scale that wasn't possible before. Even if only a small share of the flags are real errors, it previews automated peer review becoming a standard step in research.</p>
+        <p class="src"><a href="https://dealroom.co/news/179197-deepmind-quietly-releases-25-000-ai-formalised-maths-papers-in-lean-4/" target="_blank" rel="noopener">Dealroom →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Dec 4 · Model release</p>
+        <h3>Alibaba opens the first Qwen 4 model, small enough for one GPU</h3>
+        <p>Qwen4-35B-A3B is a mixture-of-experts model with 35B total and 3B active parameters. It reads text, images and video, has a context window of about 1 million tokens, and ships under Apache 2.0 in BF16, FP8 and GGUF formats, with day-one support in transformers, llama.cpp, vLLM, SGLang and MLX. Artificial Analysis ranks it first among open-weight models in its size class at maximum reasoning, though it uses a lot of tokens to get there. The flagship Qwen4-Max stays closed and API-only.</p>
+        <p>The pattern continues: Chinese labs give away near-frontier capability at the size developers can actually run locally and keep the very best behind an API. That puts steady pricing pressure on US mid-tier models.</p>
+        <p class="src"><a href="https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/" target="_blank" rel="noopener">TechNode →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Dec 4 onward · Platforms</p>
+        <h3>YouTube stops paying subscription royalties on fully AI-generated music, and Tidal starts removing it tomorrow</h3>
+        <p>Tracks YouTube judges to be fully AI-generated no longer draw from the subscription royalty pool funded by YouTube Premium and YouTube Music. They stay on the platform, and YouTube's Waleed Diab told Billboard they can still earn ad revenue. AI-assisted tracks, where AI is only a production aid, are unaffected. YouTube also added likeness detection so opted-in singers can flag AI imitations of their voices. UMG called it "a very meaningful step." Tidal goes further and begins removing fully AI-generated music on December 9.</p>
+        <p>Streaming platforms are now drawing a line between AI-assisted and AI-made music. YouTube hasn't said how it will classify tracks at scale, and that will be the next fight.</p>
+        <p class="src"><a href="https://thenextweb.com/news/youtube-ai-music-subscription-royalties-voice-detection" target="_blank" rel="noopener">The Next Web →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Dec 3–8 · Legal</p>
+        <h3>Judge refuses to seal Tumbler Ridge shooter's ChatGPT logs as OpenAI seeks dismissal</h3>
+        <p>U.S. District Judge Jacqueline Scott Corley rejected OpenAI's bid to seal the Tumbler Ridge shooter's ChatGPT conversations and removed most of the redactions it requested. One outlet reports the documents are due to be unsealed today. Separately, OpenAI and Sam Altman have moved to dismiss the suits, which some reports put at 41. They argue that chatbot output is protected speech, that OpenAI had no duty to warn police after its systems flagged the user, and that the cases belong in British Columbia.</p>
+        <p>This is the leading test of whether an AI company has a duty to act on dangerous conversations it detects. Once the logs are public, they will shape that debate far beyond this courtroom.</p>
+        <p class="src"><a href="https://globalnews.ca/news/12179914/openai-tumbler-ridge-shooter-chatgpt-logs-court/" target="_blank" rel="noopener">Global News →</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><h2>Startup World</h2><span>Three stories</span></div>
+    <p class="note">Only three items held up to sourcing. Several other "funding rounds" in this week's roundups couldn't be confirmed and were left out.</p>
+    <div class="grid">
+      <article class="story">
+        <p class="date">Dec 6 · Shutdown</p>
+        <h3>Anything, a vibe-coding app builder once valued at $100M, shuts down</h3>
+        <p>Anything, co-founded by Dhruv Amin and Marcus Lowe, is closing its AI app builder. The editor goes dark December 11, hosting ends January 4 (taking users' live apps offline), and exports stay open until early March. Its Skydive agent platform is also winding down, with refunds for unused credits. The company says it's "taking a new direction" but hasn't said what that is. Anything raised $11M at a $100M valuation in 2025 after hitting $2M ARR in two weeks, then was pulled from Apple's App Store twice this year under the rule against apps running downloaded code.</p>
+        <p class="src"><a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" target="_blank" rel="noopener">TechCrunch →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">This week · Shutdown</p>
+        <h3>India's Rocket, a Lovable rival, will close December 31 after investors pull a round</h3>
+        <p>Rocket (formerly DhiWise) told users to export their code before December 31, when all hosted sites go offline. A spokesperson said investors dropped a planned round, reportedly $40–50M at about a $500M valuation, after CEO Vishal Virani suffered a near-fatal medical event in September. Moneycontrol reported that diligence found revenue discrepancies, which Rocket disputes. The company raised a $15M seed led by Salesforce Ventures with Accel only 14 months ago.</p>
+        <p>Two vibe-coding shutdowns in one week point to the same thing: app builders that wrap someone else's model have thin moats, and investors are quick to pull back when the numbers wobble.</p>
+        <p class="src"><a href="https://inc42.com/buzz/accel-backed-vibe-coding-startup-rocket-to-shut-down-on-december-31/" target="_blank" rel="noopener">Inc42 →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Dec 3 · Funding</p>
+        <h3>Baseten raises $3B at $30B as AI inference becomes its own category</h3>
+        <p>Inference platform Baseten closed a $3 billion Series G at a $30 billion valuation, led by Sands Capital and Altimeter. That's 2.3 times the $13B mark from its June Series F and six times January's $5B. Some reports describe two tranches priced at $26B and $30B. ARR has reportedly tripled since June. Bloomberg's October report expected a roughly $2B raise, so the final round came in bigger.</p>
+        <p>The demand behind this round is real. It's companies paying to run models in production rather than to train them, and the infrastructure layer is where much of the AI money is landing now.</p>
+        <p class="src"><a href="https://www.baseten.co/blog/announcing-our-series-g/" target="_blank" rel="noopener">Baseten →</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><h2>Venture Capital</h2><span>Three stories</span></div>
+    <div class="grid">
+      <article class="story">
+        <p class="date">Dec 7 · Mega-round</p>
+        <h3>Blue Origin takes $10B+ of outside money for the first time, at a $140B+ valuation</h3>
+        <p>After 26 years and more than $28B of Jeff Bezos's own money, Blue Origin closed an oversubscribed $10B+ Series A led by Coatue and Bezos, who put in $2B himself. Participants include Accel, Fidelity, Franklin Templeton, Goldman Sachs, JPMorgan, Khosla Ventures and WCM, plus strategic checks from Amazon, Nvidia and OpenAI. The round opened in July at a $130B pre-money valuation, and the company says it turned money away. The proceeds go to high-cadence New Glenn launches and the TeraWave and Project Sunrise constellations, the latter tied to Blue Origin's orbital data-center plans.</p>
+        <p>The Nvidia and OpenAI checks are the tell. Investors are underwriting space as AI compute infrastructure, not just launch services.</p>
+        <p class="src"><a href="https://www.geekwire.com/2026/blue-origin-raises-10b-in-its-first-outside-funding-round-with-amazon-among-the-investors/" target="_blank" rel="noopener">GeekWire →</a> &nbsp; <a href="https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a" target="_blank" rel="noopener">Blue Origin →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Dec 2 · New fund + thesis</p>
+        <h3>Glade Brook closes $1.1B, betting on an AI shake-out</h3>
+        <p>Glade Brook Capital Partners, an early backer of SpaceX and Stripe, closed its fifth Strategic Growth Fund at $1.1B, more than double its last fund ($515M in 2025) and well above a $750M target. It will invest from Series A through pre-IPO across AI, space, defense and fintech. Founder Paul Hudson told the FT that rising AI infrastructure costs and higher rates will force a shake-out, and that this "should open up attractive opportunities for investors that are doing their homework now."</p>
+        <p>This is a contrarian position at scale: raise big now in order to buy the solid companies squeezed out of the mega-rounds.</p>
+        <p class="src"><a href="https://dealroom.co/news/178024-glade-brook-raises-1-1b-fund-to-bet-on-ai-shake-out/" target="_blank" rel="noopener">Dealroom →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Dec 3 · New fund</p>
+        <h3>T. Rowe Price closes an $880M late-stage venture fund anchored by Anthropic and Databricks</h3>
+        <p>T. Rowe Price held the final close of its first dedicated late-stage private vehicle at about $880 million. The fund was oversubscribed, with commitments from new and existing clients worldwide, and its largest holdings include Anthropic and Databricks. Traditional mutual-fund managers increasingly treat pre-IPO AI as an asset class they need to offer directly, since the best companies are staying private far longer.</p>
+        <p class="src"><a href="https://www.troweprice.com/en/us/press/2026/press-release--t--rowe-price-closes-late-stage-venture-and-growt" target="_blank" rel="noopener">T. Rowe Price →</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="feature">
+    <p class="flag">Founder biography</p>
+    <h2>Ruth Handler built Mattel in a garage, invented Barbie over her partners' objections, and lost it all</h2>
+    <p class="dek">Mattel's co-founder was a marketing pioneer, was later convicted of fraud, and finished her career with a company for breast cancer survivors.</p>
+    <div class="cols">
+      <p>Ruth Mosko was born in Denver in 1916, the tenth child of Polish-Jewish immigrants, and was raised largely by an older sister who ran a drugstore and lunch counter. She preferred work to school. In 1938 she married her high-school sweetheart, Elliot Handler, and moved to Los Angeles. Elliot was a gifted industrial designer who made furniture and picture frames out of new plastics like Lucite. Ruth was the one who sold them.</p>
+      <p>In 1945, the Handlers and Harold "Matt" Matson started a small business in a garage workshop, naming it Mattel after "Matt" and "Elliot." Ruth's name wasn't in it, though she ran the business side. Scraps from picture frames became dollhouse furniture, then toys: ukuleles, music boxes, toy guns. Matson soon sold out, and Ruth and Elliot built the company together.</p>
+      <p>Her first big bet was in marketing. In 1955 she committed about $500,000, roughly the company's entire net worth, to a year of sponsorship on Disney's new <em>Mickey Mouse Club</em>. Toy companies then advertised only at Christmas, and only to parents. Mattel advertised directly to children, all year, on television, and the toy industry has worked that way ever since.</p>
+      <blockquote>"My whole philosophy of Barbie was that through the doll, the little girl could be anything she wanted to be."<cite>Ruth Handler</cite></blockquote>
+      <p>The second bet was Barbie. Watching her daughter Barbara play with paper dolls cast as grown women, Ruth saw a gap: every doll on the market was a baby to be mothered. Her (mostly male) colleagues told her nobody would buy an adult-bodied doll. On a 1956 trip to Switzerland she found Bild Lilli, a German novelty doll, and brought several home. Barbie, named after Barbara, debuted at the New York Toy Fair in March 1959 and sold about 300,000 units in her first year. Ken, named after their son, followed in 1961. The real business model was the wardrobe: a doll sold once, while outfits and accessories kept selling.</p>
+      <p>Mattel went public in 1960 and grew into the world's largest toy company, with Ruth as president. The fall came quickly. In 1970 she was diagnosed with breast cancer and had a mastectomy. By 1975, amid falling results, she and Elliot had been pushed out after an SEC investigation into falsified financial reports. In 1978 she was indicted for fraud and false reporting; she pleaded no contest and was sentenced to a fine and 2,500 hours of community service.</p>
+      <p>Her second company grew out of the cancer. Frustrated by the crude breast prostheses available after her surgery, she founded Nearly Me in 1976 to make realistic, properly sized forms, and personally fitted customers, including First Lady Betty Ford. She sold it in 1991. Ruth Handler died in 2002 at 85. Her career holds two lessons for founders. She saw demand everyone else dismissed and built the distribution to reach it. And the pressure to make the numbers look right can undo all of it.</p>
+    </div>
+    <p class="src"><a href="https://en.wikipedia.org/wiki/Ruth_Handler" target="_blank" rel="noopener">Wikipedia: Ruth Handler →</a> &nbsp; <a href="https://www.britannica.com/biography/Ruth-Handler" target="_blank" rel="noopener">Britannica →</a></p>
+  </section>
+
+  <footer>Compiled overnight from open web sources. Most items cross-checked against at least two outlets, but this is a personal digest, not a wire service, so verify before you trade, invest or cite. Previous founders: Chuck Feeney.</footer>
+</div>
