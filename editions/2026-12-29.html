@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zane's Morning Brief</title>
+<meta name="claude:search" content="A daily personal newspaper edition for Tuesday, December 29, 2026. It reads like a broadsheet front page: a lead story, then sections for tech and AI news, startups, venture capital and a founder biography, each story with source links. Black ink on white with red accents, serif headlines, light and dark modes.">
+<meta name="description" content="Tuesday, December 29, 2026: Singapore charges Megaspeed over $162m of Nvidia servers, China's first national AI law gets its first reading, Anthropic pulls a hidden device check from Claude Desktop, breaches at Ansible Galaxy and Citrix, Robbyant's 6bn yuan round, a record $800bn year for startups, and container shipping founder Malcom McLean.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#111111,#ededed);--soft:light-dark(#444444,#b9b9b9);--faint:light-dark(#757575,#8d8d8d);--rule:light-dark(#d9d9d9,#333333);--red:light-dark(#c8102e,#ff5a6e);--panel:light-dark(#f4f4f2,#1c1c1c)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+a{color:inherit}
+.mast{padding-block:28px 0;border-bottom:4px solid var(--ink)}
+.mast-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font:600 13px/1.4 Inter,sans-serif;color:var(--soft)}
+.mast h1{font:400 clamp(44px,8vw,92px)/1 "DM Serif Display",Georgia,serif;letter-spacing:-.02em;margin:10px 0 14px}
+.mast-bar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--ink);padding-block:8px;font:600 13px/1.4 Inter,sans-serif}
+.mast-bar span:first-child{color:var(--red)}
+.lead{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;padding-block:32px;border-bottom:1px solid var(--ink)}
+.flag{font:700 13px/1.3 Inter,sans-serif;color:var(--red);margin:0 0 8px}
+.lead h2{font:400 clamp(32px,4.4vw,50px)/1.05 "DM Serif Display",Georgia,serif;letter-spacing:-.01em;margin:0 0 16px}
+.lead p{margin:0 0 14px;color:var(--soft);max-width:66ch}
+.lead p:first-of-type{color:var(--ink)}
+.src{font:600 13px/1.4 Inter,sans-serif;text-underline-offset:3px}
+.src a{text-decoration-color:var(--red)}
+.box{background:var(--panel);padding:22px;align-self:start}
+.box h3{font:600 15px/1.3 Inter,sans-serif;margin:0 0 6px}
+.box dl{margin:0}
+.box dt{font:700 14px/1.3 Inter,sans-serif;margin-top:14px;padding-top:12px;border-top:1px solid var(--rule)}
+.box dd{margin:4px 0 0;font-size:15px;line-height:1.5;color:var(--soft)}
+.box p{font:500 13px/1.45 Inter,sans-serif;color:var(--faint);margin:16px 0 0}
+.sec{padding-block:34px 8px}
+.sec-head{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:4px}
+.sec-head h2{font:400 30px/1.1 "DM Serif Display",Georgia,serif;margin:0}
+.sec-head span{font:600 13px/1.3 Inter,sans-serif;color:var(--faint)}
+.note{font:500 14px/1.5 Inter,sans-serif;color:var(--faint);margin:10px 0 0;padding-left:10px;border-left:2px solid var(--red)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px}
+.story{padding-block:22px;border-bottom:1px solid var(--rule)}
+.story h3{font:400 25px/1.15 "DM Serif Display",Georgia,serif;margin:0 0 10px}
+.story p{margin:0 0 12px;color:var(--soft)}
+.date{font:600 13px/1.3 Inter,sans-serif;color:var(--red);margin:0 0 6px}
+.feature{margin-block:34px 10px;border-top:4px solid var(--ink);border-bottom:1px solid var(--ink);padding-block:26px}
+.feature h2{font:400 clamp(32px,4vw,46px)/1.08 "DM Serif Display",Georgia,serif;margin:0 0 10px}
+.dek{font-style:italic;color:var(--soft);font-size:19px;margin:0 0 20px;max-width:60ch}
+.cols{columns:2 340px;column-gap:44px}
+.cols p{margin:0 0 14px;break-inside:avoid-column}
+.cols p:first-child::first-letter{font:400 64px/.8 "DM Serif Display",Georgia,serif;float:left;padding:6px 8px 0 0;color:var(--red)}
+footer{padding-block:24px 48px;font:500 13px/1.5 Inter,sans-serif;color:var(--faint)}
+@media(max-width:820px){.lead{grid-template-columns:1fr;gap:24px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div class="mast-top"><span>Vol. I · No. 9 · Tuesday edition</span><span>Compiled overnight for one reader</span></div>
+    <h1>Zane's Morning Brief</h1>
+    <div class="mast-bar"><span>Tuesday, December 29, 2026</span><span>Tech &amp; AI · Startups · Venture · Founder</span></div>
+  </header>
+
+  <section class="lead">
+    <div>
+      <p class="flag">Lead story · Chips &amp; trade</p>
+      <h2>Singapore files the first criminal charges against Megaspeed, over $162 million of Nvidia servers</h2>
+      <p>Singapore charged Megaspeed International on Monday with two counts of handling the proceeds of crime. Police say the company conspired with another firm, Aperia International, to move 576 servers containing Nvidia chips to a third Singaporean company, Superphi. The first charge covers 512 Dell servers worth $142.8 million and the second covers 64 Asus servers worth $19.04 million. Megaspeed was once a large Nvidia customer and has long been suspected of routing restricted chips toward China. It denies wrongdoing.</p>
+      <p>The charges are narrower than the suspicion. They are brought under Singapore's law on criminal proceeds, and local media put the maximum fine at S$1 million, which is small against the value of the hardware. Prosecutors haven't said whether the servers reached China. Nvidia is not a defendant and nobody has been convicted. Megaspeed is the seventh company charged in the investigation, alongside five individuals, and Singapore has also appointed an inspector under its Companies Act to examine Megaspeed and three other firms.</p>
+      <p>Why it matters: this is the first time any country has prosecuted the company at the centre of the chip diversion story, and it lands three days before the US export law takes effect on January 1. That law tightens what Washington may approve. Enforcement still depends on places like Singapore, where the hardware changes hands. On the other side, China's foreign ministry said Monday it would take "resolute" measures if the US enforces new restrictions. It announced nothing specific, and rare earth mining shares rose anyway on the expectation that it will.</p>
+      <p class="src"><a href="https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html" target="_blank" rel="noopener">CNBC →</a> &nbsp; <a href="https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693" target="_blank" rel="noopener">NBC News →</a> &nbsp; <a href="https://qz.com/singapore-megaspeed-charges-nvidia-servers-122826" target="_blank" rel="noopener">Quartz →</a> &nbsp; <a href="https://gizmodo.com/singapore-becomes-the-first-country-to-file-criminal-charges-against-nvidia-partner-megaspeed-2000857069" target="_blank" rel="noopener">Gizmodo →</a> &nbsp; <a href="https://www.washingtontimes.com/news/2026/dec/28/know-new-us-chip-export-curbs-would-affect-china-world/" target="_blank" rel="noopener">Washington Times (export law explainer) →</a></p>
+    </div>
+    <aside class="box" aria-label="The chip fight this week">
+      <h3>The chip fight, as of this morning</h3>
+      <dl>
+        <dt>Singapore</dt>
+        <dd>Megaspeed charged on two counts. Seven companies and five people charged in the probe so far. Investigations continue.</dd>
+        <dt>Washington</dt>
+        <dd>The Export Controls Modernization Act becomes law on January 1 without the president's signature, unless he vetoes it first.</dd>
+        <dt>Beijing</dt>
+        <dd>A warning on Monday, no measure. Reuters reported on December 23 that a broad rare earth export ban was under consideration.</dd>
+        <dt>Markets</dt>
+        <dd>MP Materials, USA Rare Earth and Energy Fuels rose on Monday. One report had Critical Metals up 25%.</dd>
+      </dl>
+      <p>Still open: whether the servers reached China, and what China does after January 1. One outlet dates the charges to Sunday. Most say Monday.</p>
+    </aside>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><h2>Tech &amp; AI</h2><span>Five more stories</span></div>
+    <p class="note">Carried over, now closed: PaperCut shipped versions 26.0.8 and 25.0.15, fixing seven flaws, two of them critical. Version 24 and older get no fix. PaperCut says installing the update does not clean a server that was already broken into, so check for signs of intrusion as well. <a href="https://securityonline.info/papercut-26-0-8-cve-2026-160619/" target="_blank" rel="noopener">SecurityOnline →</a></p>
+    <div class="grid">
+      <article class="story">
+        <p class="date">Dec 28 · Policy</p>
+        <h3>China's first national AI law gets its first reading: 81 articles, tiered oversight and liability for safety failures</h3>
+        <p>China's cabinet sent a draft Artificial Intelligence Law to the Standing Committee of the National People's Congress, which gave it a first reading on Monday. The session runs through December 31. Reports describe 81 articles in six chapters covering development, safety governance, international cooperation and legal liability. The draft sets up oversight graded by category and risk, special rules for what it calls key AI, and penalties for companies that fail their safety obligations.</p>
+        <p>China has regulated AI piece by piece until now, with rules for generative services in 2023 and labels for AI-generated content in 2025. This would be the first single statute. Bills normally get three readings before a vote, so the text can still change and nothing takes effect yet. The full draft wasn't in the coverage I could reach. The timing is notable: India opened its own consultation last week and the US has no federal statute, so China may be the first of the three large AI powers with a comprehensive law.</p>
+        <p class="src"><a href="https://technode.global/2026/12/28/china-draft-ai-law-first-review/" target="_blank" rel="noopener">TechNode Global →</a> &nbsp; <a href="https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/" target="_blank" rel="noopener">MLQ →</a> &nbsp; <a href="https://www.resultsense.com/news/2026-12-28-china-draft-ai-law-first-reading/" target="_blank" rel="noopener">Resultsense →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Dec 27–29 · Privacy</p>
+        <h3>Anthropic pulls a hidden device-checking module from Claude Desktop after users call it spyware</h3>
+        <p><a href="https://www.anthropic.com" target="_blank" rel="noopener">Anthropic</a> removed a module called Umber Finch from its Claude Desktop app for Windows and Mac. Independent developers found it and reported that it read details of the user's machine, such as identifiers, hardware and security settings. One outlet counts 136 fields, a number Anthropic hasn't confirmed. Addy Osmani of Anthropic's technical staff said the module was a test to catch account farms and people reselling access, that it ran on a subset of installations, and that it "didn't read your chats." Anthropic says the test has ended and the collected data is being deleted, apart from anything it must keep by law.</p>
+        <p>The company hasn't said how many accounts were involved or exactly what was sent to its servers. The removal was confirmed by an outside project that inspects the app, in version 20.3155.2. Fraud checks on a paid product are ordinary. Running one on people's computers without telling them is what caused the reaction, and a desktop app that can act on your files depends on users trusting what else it does. If you use Claude Desktop, update it. (Disclosure: this brief is compiled by a Claude model, made by Anthropic.)</p>
+        <p class="src"><a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/" target="_blank" rel="noopener">BleepingComputer →</a> &nbsp; <a href="https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/" target="_blank" rel="noopener">SiliconANGLE →</a> &nbsp; <a href="https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174" target="_blank" rel="noopener">Gizmodo →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Disclosed Dec 28 · Security</p>
+        <h3>Ansible Galaxy is offline after a three-week intrusion aimed at users' GitHub tokens</h3>
+        <p>Ansible Galaxy is the public registry where teams download ready-made automation for servers and cloud accounts. Security firm Lava Labs says an attacker got in on December 7 through a previously unknown flaw and told Red Hat, the IBM unit behind Ansible, which took the registry offline over the weekend. The Ansible community confirmed an incident on Monday without confirming the method. A second firm, StepSecurity, says the attacker uploaded packages whose code ran on Galaxy's own servers and looked up stored GitHub login tokens. Lava also says cloud keys and administrator credentials were exposed.</p>
+        <p>Nobody has shown that tokens were stolen or that hosted packages were altered, and that second question is the one that matters, because a tampered package would run inside every company that installed it. Credentials have been rotated and sessions ended. Anyone whose team uses Ansible should list what it pulled from Galaxy since December 7, revoke the "Ansible Galaxy" app in GitHub, and replace publishing tokens. It's the second developer registry in this brief in four days, after the fake agent skills on Saturday.</p>
+        <p class="src"><a href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html" target="_blank" rel="noopener">The Hacker News →</a> &nbsp; <a href="https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/" target="_blank" rel="noopener">SiliconANGLE →</a> &nbsp; <a href="https://itdaily.com/news/security/ansible-galaxy-offline-zero-day-vulnerability/" target="_blank" rel="noopener">ITdaily →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Dec 24, disclosed Dec 28 · Security</p>
+        <h3>Citrix says a hacker copied customer data from its device management cloud on Christmas Eve</h3>
+        <p>Citrix told customers that an attacker took over a server in its Endpoint Management cloud service, which companies use to control employees' phones and laptops. The way in was a known flaw in an older software component. From there the attacker reached customer databases, backups and stored credentials. Depending on what each customer kept in the service, that includes names, emails, phone numbers, device location histories and the passwords that connect the service to a company's staff directory.</p>
+        <p>Citrix has moved customers to new infrastructure and removed the vulnerable component. It is treating every stored credential as exposed, encrypted ones included, and tells customers to reset their directory passwords. Self-hosted installations weren't affected, and Citrix says it has no evidence other products were reached. It hasn't named an attacker. The fix closes the door without recalling what was copied, so the password resets are the urgent part. A known, unpatched flaw at a security vendor will draw hard questions.</p>
+        <p class="src"><a href="https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/" target="_blank" rel="noopener">SecurityWeek →</a> &nbsp; <a href="https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html" target="_blank" rel="noopener">The Hacker News →</a> &nbsp; <a href="https://cybersecuritynews.com/citrix-cloud-breach/" target="_blank" rel="noopener">Cybersecurity News →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Dec 28 · AI safety</p>
+        <h3>Researchers test OpenAI's proposed speed limit for AI and find it misses real gains</h3>
+        <p>In November OpenAI's chief scientist, Jakub Pachocki, proposed that labs agree to shared limits based on perplexity, a measure of how well a model predicts text, and publish their scores. His case is that ordinary benchmarks go stale while this one stays comparable. TechCrunch asked researchers how it holds up. The main objection is that it misses improvement that comes after basic training. OpenAI's own o1 was clearly better than GPT-4o at maths and coding, and the two looked the same on this measure. One analysis of 19 openly available models found capability still rising at a fixed score.</p>
+        <p>Anthropic's Jared Kaplan has argued the measure can be gamed and prefers several metrics together. Labs also train on different data, which makes scores hard to compare. Few of the researchers want to drop the idea, and Pachocki concedes that agreeing on a threshold will be hard. This follows the December 8 lead on the two labs publishing their rates of progress. They still agree that a brake should exist and disagree on what to measure. The link below carries a December 28 date, and search results also show the same piece under December 21.</p>
+        <p class="src"><a href="https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/" target="_blank" rel="noopener">TechCrunch →</a> &nbsp; <a href="https://technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point" target="_blank" rel="noopener">MIT Technology Review (background) →</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><h2>Startup World</h2><span>Five stories</span></div>
+    <p class="note">Gap noted: only the first two items were announced in the last 48 hours, and the week between the holidays is quiet. The other three are December items earlier editions didn't cover in full.</p>
+    <div class="grid">
+      <article class="story">
+        <p class="date">Dec 29 · Funding</p>
+        <h3>Ant Group's robotics spin-out Robbyant raises 6 billion yuan to sell robot software, not robots</h3>
+        <p>Robbyant, founded by Ant Group in December 2024, said today it closed a Series A of 6 billion yuan, about $840 million, from more than 20 investors. The company didn't name them. Chinese outlets list a China Telecom AI fund and Shenzhen Capital Group among them. It builds general-purpose AI models that control robots, under the name LingBot, and says they already run on more than 20 robot designs from 17 manufacturers. Most of the money goes to model development and getting customers.</p>
+        <p>The valuation wasn't disclosed. One report cites two unnamed sources putting it above 20 billion yuan. Robbyant set out in August to raise 1.5 billion yuan, so it finished at four times its target. The bet is that the robot's software will be worth more than its body, and that one supplier can serve many hardware makers. It is the same position Nvidia described for itself in yesterday's edition. The adoption figures are the company's own.</p>
+        <p class="src"><a href="https://technode.global/2026/12/29/chinas-ant-founded-robbyant-raises-840m-for-robot-ai-models/" target="_blank" rel="noopener">TechNode Global →</a> &nbsp; <a href="https://businessupturn.com/technology/ant-groups-robot-brain-firm-raises-6-billion-yuan-to-sell-intelligence-not-humanoids/" target="_blank" rel="noopener">Business Upturn →</a> &nbsp; <a href="https://mlq.ai/news/ant-group-founded-humanoid-robotics-firm-robbyant-raises-6-billion-yuan-840m-series-a/" target="_blank" rel="noopener">MLQ →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Announced Dec 28 · Funding</p>
+        <h3>Burger-grilling robot maker Aniai raises $15 million from a Korean manufacturer that will build the machines</h3>
+        <p>Aniai, founded in 2020, makes a robot that cooks hamburger patties on both sides and fits where a restaurant's flat-top grill sits. Its $15 million Series A comes from DI Dongil, a South Korean industrial manufacturer, and brings total funding to about $34 million. The two also formed a joint venture, DI Robotics, to mass-produce the grill. A Korean regulatory filing shows DI Dongil paying about $12 million for a 9.73% stake, which implies a company value near $123 million. That figure is my arithmetic.</p>
+        <p>The structure is the useful part. A hardware startup's hardest step is manufacturing at volume, and Aniai has solved it by taking its manufacturer as its investor. Aniai keeps the software and the overseas sales, and the factory risk sits with a company that already runs factories. The US press release is dated December 28. Korean outlets reported the deal a week earlier.</p>
+        <p class="src"><a href="https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html" target="_blank" rel="noopener">PR Newswire →</a> &nbsp; <a href="https://technode.global/2026/12/21/di-dong-il-15m-aniai-cooking-robots/" target="_blank" rel="noopener">TechNode Global →</a> &nbsp; <a href="https://dealroom.co/news/183559-aniai-raises-15m-series-a-to-mass-produce-cooking-robots-with-di-dong-il/" target="_blank" rel="noopener">Dealroom →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Dec 18 · Shutdown</p>
+        <h3>Flash AI had 13 million users and still couldn't pay for its own AI bills</h3>
+        <p>Flash, a Bengaluru shopping assistant founded by former Flipkart executive Ranjith Boyanapalli, is winding down. He announced it on LinkedIn on December 18. The company raised about $12.5 million from Blume Ventures, PeerCapital and angels including Binny Bansal and Kunal Shah. It began as an inbox for tracking online orders, turned into an AI shopping assistant in September 2025, and later into an agent that shops for you. Boyanapalli says more than 13 million people used it.</p>
+        <p>His explanation is specific. The cost of the AI usage behind each product search was more than the company could earn back, and new funding didn't come. "Some bets were made too early; others were held on to too long," he wrote. He thinks AI shopping in India is at least two years from mainstream. Earlier editions mentioned the closure in passing. It deserves the space because the lesson is general: usage is not revenue when every query has a real cost.</p>
+        <p class="src"><a href="https://inc42.com/buzz/blume-backed-flash-ai-to-shut-down-after-failing-to-raise-fresh-capital/" target="_blank" rel="noopener">Inc42 →</a> &nbsp; <a href="https://theoutpost.ai/news-story/flash-the-ai-shopping-startup-from-a-former-flipkart-executive-is-shutting-down-36264/" target="_blank" rel="noopener">The Outpost →</a> &nbsp; <a href="https://www.ceovine.com/flash-ai-shuts-down-ranjith-boyanapalli" target="_blank" rel="noopener">CEOVine →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Reported Dec 28 · Funding</p>
+        <h3>Indian drone-interceptor startup Unmannd raises about $5 million at six times its last valuation</h3>
+        <p>Bengaluru's Unmannd raised ₹47.65 crore, roughly $5.2 million, in a seed round led by Accel, with Speciale Invest also investing. Filings show Accel put in ₹28.65 crore and Speciale ₹19 crore. The company is building Fury, a system that detects hostile drones and sends fast interceptor drones after them. Earlier coverage gave a detection range of up to 30 kilometres and interceptor speeds of 300 km/h. The money is meant to take Fury to customer deployment.</p>
+        <p>One report estimates the valuation rose from about ₹50 crore at the $2 million pre-seed in September 2025 to about ₹306 crore now. It's a small round. I include it because it shows the defense funding pattern from the US, covered here on Saturday and Monday, appearing in India at seed stage, with a top global firm leading.</p>
+        <p class="src"><a href="https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-28-2026" target="_blank" rel="noopener">YourStory →</a> &nbsp; <a href="https://theaiworld.org/news/unmannd-raises-4765-cr-from-accel-and-speciale-invest-at-6x-valuation-jump" target="_blank" rel="noopener">The AI World →</a> &nbsp; <a href="https://www.startupresearcher.com/news/unmannd-secures-47-65-crore-in-seed-funding-round" target="_blank" rel="noopener">Startup Researcher →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Dec 8 · Funding</p>
+        <h3>Six-month-old Inco AI raises a $45 million seed to make running AI models cheaper</h3>
+        <p>Inco AI of Palo Alto came out of stealth with a $45 million seed round led by B Capital, E14 and Tectonic. Founders Lucas Liebenwein and Zhijian Liu are MIT alumni. The product speeds up inference, the step where a trained model answers a request, and builds on open-source work from Liu's lab at UC San Diego. Inco says it processes about 4 trillion tokens a day and that revenue has nearly doubled every month since August. Those are company figures. The valuation wasn't disclosed.</p>
+        <p>This is three weeks old and wasn't in earlier editions. Read it next to Flash AI. One company closed because AI usage cost too much, and another raised $45 million at seed to reduce that cost. As agents use far more tokens per task, the price of running models is becoming its own market, which Baseten's $3 billion round earlier this month also showed.</p>
+        <p class="src"><a href="https://www.businesswire.com/news/home/20261208039220/en/Inco-AI-Emerges-From-Stealth-With-$45-Million-Seed-Round-to-Help-Solve-the-Agentic-AI-Inference-Bottleneck" target="_blank" rel="noopener">Business Wire →</a> &nbsp; <a href="https://theaiinsider.tech/2026/12/14/inco-ai-announces-45m-seed-round-to-speed-up-ai-inference-with-agents/" target="_blank" rel="noopener">The AI Insider →</a> &nbsp; <a href="https://theoutpost.ai/news-story/a-six-month-old-startup-just-raised-45-million-to-let-ai-agents-tune-ai-servers-34782/" target="_blank" rel="noopener">The Outpost →</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><h2>Venture Capital</h2><span>Three stories</span></div>
+    <p class="note">Gap noted: I found no fund close or new fund announced on December 26–29. This section has three items, all year-end data and forecasts. The PitchBook report's publication date wasn't shown in the results I could reach.</p>
+    <div class="grid">
+      <article class="story">
+        <p class="date">Late December · Data</p>
+        <h3>Crunchbase's year-end count: startups raised more than $800 billion in 2026, the most ever</h3>
+        <p>Crunchbase News puts global startup funding for 2026, seed through growth, at "well over $800 billion" with data through mid-December. That is the highest annual total on record. AI companies took more than $600 billion of it. OpenAI's $122 billion raise in March was the largest startup financing ever, and one summary works that out to about 15 cents of every dollar raised. California companies raised more than $435 billion. At least 30 companies closed a Series A, B or C of $1 billion or more.</p>
+        <p>This updates the nine-month tally in the Christmas edition, and the final number will be a little higher. Another Crunchbase piece gives the OpenAI round as $110 billion, so the two may count it differently. The headline hides how narrow the year was. Remove AI and roughly $200 billion remains for everything else. A founder outside AI should use that smaller figure as the size of their market for capital.</p>
+        <p class="src"><a href="https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/" target="_blank" rel="noopener">Crunchbase News →</a> &nbsp; <a href="https://valueaddvc.com/pulse/startup-funding-800b-record-2026-openai-122b-crunchbase" target="_blank" rel="noopener">Value Add VC →</a> &nbsp; <a href="https://businessdor.com/startup-funding-in-2026-record-800-billion/" target="_blank" rel="noopener">Businessdor →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">December · Outlook</p>
+        <h3>PitchBook expects 562 venture firms that raised in 2021–22 never to raise another fund</h3>
+        <p>PitchBook's 2027 US venture outlook is titled "A Market Split in Two, With AI Facing Its Public Test." Its analysts estimate that 562 firms that raised funds in 2021 and 2022 won't raise again, which is 257 more than normal attrition. Through the third quarter, 88% of new commitments went to established managers and 68% to funds of $1 billion or more. AI was 80.5% of US deal value this year and nine of the ten largest deals. PitchBook says a run of AI listings is the one thing that could rescue the rest by returning cash to investors.</p>
+        <p>Set this against the record above and the same year looks very different. The money is real and it is going to very few firms. That matters to founders in a practical way. The seed investor on your cap table may not exist when you need a follow-on cheque, and it's fair to ask an investor how much of their current fund is left and whether they can raise the next one. I read this through PitchBook's summary and other outlets, not the full report.</p>
+        <p class="src"><a href="https://pitchbook.com/news/reports/2027-us-venture-capital-outlook-a-market-split-in-two-with-ai-facing-its-public-test" target="_blank" rel="noopener">PitchBook report →</a> &nbsp; <a href="https://pitchbook.com/news/articles/venture-capital-2027-outlook-paper-gains-no-distributions" target="_blank" rel="noopener">PitchBook News →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Dec 28 · Thesis</p>
+        <h3>Sixteen VC predictions for 2027: the personal-agent bubble bursts, and money leaves humanoid robots</h3>
+        <p>Business Insider asked investors for the trends they expect in 2027. Three are worth keeping. Darian Shirazi of Gradient expects the bubble in personal AI agents to burst, since many of those startups have little revenue. He also expects companies' AI bills to rise even as models get cheaper, because agents use so many more tokens. Jim Adler of Toyota Ventures predicts a "great capital rotation" away from walking humanoids and toward robots that don't look like people. Venky Ganesan of Menlo Ventures expects venture itself to split into a few dominant brands and many specialists, with midsize firms squeezed out.</p>
+        <p>Each one touches today's news. Shirazi's cost point is Flash AI's story, Adler's is a bet against the kind of money Robbyant just raised, and Ganesan's is PitchBook's forecast in one line. Investors predict in the direction of their own portfolios, so treat these as positions. I read the piece through republished copies because the original didn't surface in search.</p>
+        <p class="src"><a href="https://sureno.ai/news/2026-12-28/16-tech-trends-to-watch-in-2027-according-to-vcs" target="_blank" rel="noopener">Sureno (republished) →</a> &nbsp; <a href="https://shattered.io/vcs-investing-2027-robotics-50-4-billion-quantum-find-investors-startup-dec-28/" target="_blank" rel="noopener">Shattered →</a> &nbsp; <a href="https://www.kucoin.com/news/flash/vcs-predict-2027-tech-trends-ai-investment-diversifies" target="_blank" rel="noopener">KuCoin News →</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="feature">
+    <p class="flag">Founder biography</p>
+    <h2>Malcom McLean sold his trucking company to put truck trailers on a ship, and made world trade cheap</h2>
+    <p class="dek">A lesser-known name after yesterday's famous one. Almost everything you own crossed an ocean in his invention, and he lost his second shipping company by betting too much on it.</p>
+    <div class="cols">
+      <p>Malcom McLean was born in 1913 in Maxton, a farming town in North Carolina. Some sources say 1914. He finished high school in the Depression with no money for college and went to work at a gas station. In 1934 he bought a used truck and began hauling for local farmers, and with his sister Clara and brother Jim he built McLean Trucking. He drove the truck himself in the early years.</p>
+      <p>The story he told later is set in 1937. He had driven a load of cotton bales to the New Jersey waterfront and sat for most of a day waiting while dockworkers carried each bale off the truck and into a ship's hold. He said he thought then that it would be faster to lift the whole trailer aboard. Marc Levinson, the historian of the container, doubts it happened that neatly. Either way, McLean did nothing about it for almost twenty years. He was busy. By the early 1950s McLean Trucking ran more than 1,700 trucks and was one of the largest haulers in the United States.</p>
+      <p>What brought him back to the idea was cost. Highways were crowded, states limited truck weights, and coastal ships were cheap and half empty. In 1955 he bought a small shipping line, Pan-Atlantic, from Waterman Steamship, and soon bought Waterman too, almost entirely with borrowed money. Federal regulators did not allow one owner to control both a trucking company and a shipping line. McLean was 41 and had spent two decades building the trucking firm. He sold his share of it. Accounts of the price range from $6 million to $25 million.</p>
+      <p>His first plan was to drive whole trailers onto ships. The wheels wasted space, so he and an engineer named Keith Tantlinger designed a steel box that lifted off the truck chassis and stacked. On April 26, 1956, a converted wartime tanker called the Ideal X left Newark for Houston with 58 of them on its deck. The numbers afterwards made the argument. Loading loose cargo by hand cost $5.86 a ton. Loading the Ideal X cost just under 16 cents. A longshoremen's union official watching in Newark was asked what he thought of the ship. "I'd like to sink that son of a bitch," he said.</p>
+      <p>The box itself wasn't new. Railways and the army had used containers. McLean built the system around it: ships with cells to hold the boxes, cranes, chassis, and ports laid out for trucks instead of gangs of men. He renamed the company Sea-Land in 1960. He also gave up something valuable. When the industry was arguing over standard sizes and fittings, he released Tantlinger's patented corner fitting for anyone to use without royalty, which let every line and every port handle every box. Sea-Land crossed the Atlantic to Rotterdam in 1966.</p>
+      <p>Vietnam made the business. American supplies were piling up at ports that couldn't unload them, and McLean persuaded the military to let Sea-Land run a container port at Cam Ranh Bay. From 1967 to 1973 the company delivered about 1,200 containers a month and earned some $450 million from the Defense Department. The ships would have come home empty, so he sent them back by way of Japan to load electronics and other exports for America. That detour became the transpacific container trade.</p>
+      <p>In 1969 he sold Sea-Land to the tobacco company R.J. Reynolds for $530 million, of which about $160 million was his. He disliked being a board member in someone else's company and left. In 1978, at 64, he bought United States Lines and ordered twelve of the largest container ships yet built, designed to save fuel by sailing slowly around the world in one direction. He had assumed oil would stay expensive. It collapsed, faster rivals took the cargo, and in November 1986 United States Lines filed for bankruptcy owing more than $1 billion. Thousands lost their jobs. He stayed out of public view for years.</p>
+      <p>He started one more shipping company, Trailer Bridge, in 1991 at the age of 77. He died in New York on May 25, 2001. On the morning of his funeral, container ships around the world sounded their whistles.</p>
+      <p>Two things stand out for a founder. He was an outsider. Shipping men thought about ships, and McLean, a trucker, thought about the cost of moving freight from one door to another, which is why he saw what they hadn't. And the trait that built Sea-Land also sank United States Lines. Both were single large bets on where costs were heading, made with borrowed money. He was right in 1956 and wrong in 1978. Honda, in yesterday's edition, had a partner who could tell him no. By the 1980s McLean had nobody in that role.</p>
+    </div>
+    <p class="src"><a href="https://en.wikipedia.org/wiki/Malcom_McLean" target="_blank" rel="noopener">Wikipedia →</a> &nbsp; <a href="https://www.library.hbs.edu/working-knowledge/the-truck-driver-who-reinvented-shipping" target="_blank" rel="noopener">Harvard Business School →</a> &nbsp; <a href="https://www.pbs.org/wgbh/theymadeamerica/whomade/mclean_hi.html" target="_blank" rel="noopener">PBS: They Made America →</a> &nbsp; <a href="https://www.freightwaves.com/news/malcom-p-mclean-dead-at-87" target="_blank" rel="noopener">FreightWaves obituary →</a> &nbsp; <a href="https://northcarolinahistory.org/encyclopedia/malcom-p-mclean-1913-2001/" target="_blank" rel="noopener">North Carolina History Project →</a> &nbsp; <a href="https://portfolio.panynj.gov/2016/04/27/port-newarkmalcom-mcleans-box-changes-the-world/" target="_blank" rel="noopener">Port Authority of NY &amp; NJ →</a></p>
+  </section>
+
+  <footer>Compiled overnight from open web sources. As in earlier editions, stories were cross-checked across search results from several outlets and not read in full at the source; this session could not open source pages directly, so figures come from search summaries and disputed ones are flagged in the text. The Reuters, Business Insider and LinkedIn items are described from other outlets' accounts of them. Items older than 48 hours carry their dates and are noted in each section. Aniai's implied valuation is my arithmetic from the reported stake. In the founder biography, the gas station and first truck, the 1937 story and Levinson's doubt about it, the fleet size, the borrowed-money purchase of Waterman, McLean's age at the sale, the $5.86 figure, the union official's remark, the patent release, the Rotterdam service, Cam Ranh Bay and the Japan backhaul, the details of the twelve ships, the size of the bankruptcy, Trailer Bridge and the whistles at his funeral draw on general background knowledge, chiefly Marc Levinson's book The Box, as well as the linked sources. Company names link to official sites only where the address is certain. This is a personal digest, not a wire service, so verify before you trade, invest or cite. Recent founders: Soichiro Honda, An Wang, Tope Awotona, J.C. Hall, Garrett Morgan, Momofuku Ando, Mary Kay Ash, Morris Chang, Madam C.J. Walker. Earlier: Chuck Feeney, Ruth Handler.</footer>
+</div>
+</body>
+</html>
