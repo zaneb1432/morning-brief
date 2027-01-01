@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zane's Morning Brief</title>
+<meta name="claude:search" content="A daily personal newspaper edition for Friday, January 1, 2027. It reads like a broadsheet front page: a lead story, then sections for tech and AI news, startups, venture capital and a founder biography, each story with source links. Black ink on white with red accents, serif headlines, light and dark modes.">
+<meta name="description" content="Friday, January 1, 2027: Virginia becomes the fifth state in a month to declare a cyber emergency, the US chip export law takes effect, Musk opens a Grok 5 beta as Anthropic shares fall, the FCC approves an 88,000-satellite orbital data center, New York's frontier AI law starts, a companion app passes $1 billion, 2026 venture totals, and Walmart founder Sam Walton.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#111111,#ededed);--soft:light-dark(#444444,#b9b9b9);--faint:light-dark(#757575,#8d8d8d);--rule:light-dark(#d9d9d9,#333333);--red:light-dark(#c8102e,#ff5a6e);--panel:light-dark(#f4f4f2,#1c1c1c)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+a{color:inherit}
+.mast{padding-block:28px 0;border-bottom:4px solid var(--ink)}
+.mast-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font:600 13px/1.4 Inter,sans-serif;color:var(--soft)}
+.mast h1{font:400 clamp(44px,8vw,92px)/1 "DM Serif Display",Georgia,serif;letter-spacing:-.02em;margin:10px 0 14px}
+.mast-bar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--ink);padding-block:8px;font:600 13px/1.4 Inter,sans-serif}
+.mast-bar span:first-child{color:var(--red)}
+.lead{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;padding-block:32px;border-bottom:1px solid var(--ink)}
+.flag{font:700 13px/1.3 Inter,sans-serif;color:var(--red);margin:0 0 8px}
+.lead h2{font:400 clamp(32px,4.4vw,50px)/1.05 "DM Serif Display",Georgia,serif;letter-spacing:-.01em;margin:0 0 16px}
+.lead p{margin:0 0 14px;color:var(--soft);max-width:66ch}
+.lead p:first-of-type{color:var(--ink)}
+.src{font:600 13px/1.4 Inter,sans-serif;text-underline-offset:3px}
+.src a{text-decoration-color:var(--red)}
+.box{background:var(--panel);padding:22px;align-self:start}
+.box h3{font:600 15px/1.3 Inter,sans-serif;margin:0 0 6px}
+.box dl{margin:0}
+.box dt{font:700 14px/1.3 Inter,sans-serif;margin-top:14px;padding-top:12px;border-top:1px solid var(--rule)}
+.box dd{margin:4px 0 0;font-size:15px;line-height:1.5;color:var(--soft)}
+.box p{font:500 13px/1.45 Inter,sans-serif;color:var(--faint);margin:16px 0 0}
+.sec{padding-block:34px 8px}
+.sec-head{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:4px}
+.sec-head h2{font:400 30px/1.1 "DM Serif Display",Georgia,serif;margin:0}
+.sec-head span{font:600 13px/1.3 Inter,sans-serif;color:var(--faint)}
+.note{font:500 14px/1.5 Inter,sans-serif;color:var(--faint);margin:10px 0 0;padding-left:10px;border-left:2px solid var(--red)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px}
+.story{padding-block:22px;border-bottom:1px solid var(--rule)}
+.story h3{font:400 25px/1.15 "DM Serif Display",Georgia,serif;margin:0 0 10px}
+.story p{margin:0 0 12px;color:var(--soft)}
+.date{font:600 13px/1.3 Inter,sans-serif;color:var(--red);margin:0 0 6px}
+.feature{margin-block:34px 10px;border-top:4px solid var(--ink);border-bottom:1px solid var(--ink);padding-block:26px}
+.feature h2{font:400 clamp(32px,4vw,46px)/1.08 "DM Serif Display",Georgia,serif;margin:0 0 10px}
+.dek{font-style:italic;color:var(--soft);font-size:19px;margin:0 0 20px;max-width:60ch}
+.cols{columns:2 340px;column-gap:44px}
+.cols p{margin:0 0 14px;break-inside:avoid-column}
+.cols p:first-child::first-letter{font:400 64px/.8 "DM Serif Display",Georgia,serif;float:left;padding:6px 8px 0 0;color:var(--red)}
+footer{padding-block:24px 48px;font:500 13px/1.5 Inter,sans-serif;color:var(--faint)}
+@media(max-width:820px){.lead{grid-template-columns:1fr;gap:24px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div class="mast-top"><span>Vol. I · No. 12 · New Year's Day edition</span><span>Compiled overnight for one reader</span></div>
+    <h1>Zane's Morning Brief</h1>
+    <div class="mast-bar"><span>Friday, January 1, 2027</span><span>Tech &amp; AI · Startups · Venture · Founder</span></div>
+  </header>
+
+  <section class="lead">
+    <div>
+      <p class="flag">Lead story · Security</p>
+      <h2>Virginia declares a cyber emergency and calls out the National Guard, the fifth state to do so in a month</h2>
+      <p>Governor Abigail Spanberger of <a href="https://www.governor.virginia.gov" target="_blank" rel="noopener">Virginia</a> declared a state of emergency on Thursday over attacks on state computer systems. The order lasts 45 days. It activates the Virginia National Guard's cyber units, releases $12 million in emergency money, lets agencies buy security services without the usual procurement steps, and allows the state to ask other states for help. The immediate cause was a pair of intrusions on December 24 and 25 at the Department of Social Services and the Department of Wildlife Resources. Earlier in the month an attack reached eight systems across four agencies and an outside vendor, and the state says its unemployment system was targeted but not breached.</p>
+      <p>The order's reasoning is the part to read. It says AI is raising the speed, scale and effectiveness of attacks to the point where the state's existing response is not enough. Coverage connects the wave to AI-driven penetration testing frameworks, with two named ARTEX and Cairn, that use software agents to carry out the stages of an attack a human team used to do by hand. Maryland, Kansas, Wyoming and Missouri declared emergencies earlier in December. Virginia has not said who is responsible, whether money was taken, or how many residents' records were exposed.</p>
+      <p>Why it matters: this is the argument about AI risk arriving as an operational problem for governments with small security teams. Five emergency declarations in a month is a pattern that state budgets and insurers will now price in, and it hands the February 9 House hearing a concrete case. Note the dates. December 24 and 25 are the same two days on which Google says Gemini code was copied and on which Anthropic reportedly stopped break-in attempts. Nothing I found connects the incidents, and holidays are simply when defenders are thinnest. The attribution to AI tools is also the state's framing, not a published forensic finding.</p>
+      <p class="src"><a href="https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/" target="_blank" rel="noopener">BleepingComputer →</a> &nbsp; <a href="https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/" target="_blank" rel="noopener">CBS News →</a> &nbsp; <a href="https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies" target="_blank" rel="noopener">Fox News →</a> &nbsp; <a href="https://www.yahoo.com/news/us/articles/virginia-declares-state-emergency-cyberattacks-170114873.html" target="_blank" rel="noopener">Yahoo News →</a></p>
+    </div>
+    <aside class="box" aria-label="What Virginia's emergency order does">
+      <h3>What the order does</h3>
+      <dl>
+        <dt>Duration</dt>
+        <dd>45 days from December 31.</dd>
+        <dt>People</dt>
+        <dd>National Guard cyber support and state emergency response teams are activated.</dd>
+        <dt>Money</dt>
+        <dd>$12 million in emergency funding, with normal procurement rules waived for security purchases.</dd>
+        <dt>States so far</dt>
+        <dd>Maryland, Kansas, Wyoming, Missouri and now Virginia, all in December.</dd>
+      </dl>
+      <p>Still open: who is behind the attacks, what was taken, and when the affected systems will be restored. The state has given no timeline.</p>
+    </aside>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><h2>Tech &amp; AI</h2><span>Five more stories</span></div>
+    <p class="note">Carried over: China's legislature closed its session yesterday. I found no report that the draft AI law went beyond its first reading, and no publication date for the text. Google still has not said whether model weights were among the Gemini material copied at Christmas.</p>
+    <div class="grid">
+      <article class="story">
+        <p class="date">Jan 1 · Policy</p>
+        <h3>The chip export law is in force today without a presidential signature, and Beijing has not yet answered</h3>
+        <p>The Export Controls Modernization Act became law this morning. President Trump said on December 27 that he would neither sign nor veto it, which lets a bill take effect on its own. It passed both chambers unanimously after reports that <a href="https://www.nvidia.com" target="_blank" rel="noopener">Nvidia</a>'s advanced chips had reached China. It bars sales of Nvidia's Blackwell processors there, writes existing limits on AI chips into statute, raises fines (earlier reports put the new maximum at $1.2 million a violation), and orders controls on chipmaking equipment. Outlets disagree on the deadline for those equipment rules, giving either 90 or 150 days.</p>
+        <p>China's Commerce Ministry has said it "will resolutely take countermeasures." Reuters sources say the options include broad restrictions on rare earth exports, possibly a ban, and limits on foreign chipmaking tools that contain Chinese rare earths. None had been announced when this was compiled. Chinese state media framed the law as a spur, with one line translated as "the blockade line is the starting line." The date to watch is January 10, when the pause on China's October rare earth controls is reported to run out. A law is also harder to trade away than an executive rule, which is probably why the president declined to put his name on it.</p>
+        <p class="src"><a href="https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/" target="_blank" rel="noopener">CBS News →</a> &nbsp; <a href="https://chipdispatch.com/articles/penalties-jump-to-1-2-million-as-ai-chip-export-law-takes-effect-without-trump-s" target="_blank" rel="noopener">Chip Dispatch →</a> &nbsp; <a href="https://en.etnews.com/20261229200001" target="_blank" rel="noopener">Electronic Times →</a> &nbsp; <a href="https://www.outlookindia.com/international/us-ai-chip-ban-china-ecma-2026-law-donald-trump-rare-earth-export-ban-us-china-trade" target="_blank" rel="noopener">Outlook India →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Dec 30–31 · Models and markets</p>
+        <h3>Musk opens a Grok 5 beta, and Anthropic's shares fall about 6% after its chief executive puts security ahead of speed</h3>
+        <p>Late on Wednesday Elon Musk said the next model from <a href="https://x.ai" target="_blank" rel="noopener">xAI</a>, now part of <a href="https://www.spacex.com" target="_blank" rel="noopener">SpaceX</a>, will be called Grok 5 and that a select group of users has access to a beta. He said it beats publicly released models on some internal Tesla and SpaceX engineering benchmarks and "will be released in a few days." He gave no scores, price or date, the company's documentation still lists Grok 4.7 as its latest, and he has missed Grok 5 dates before. Observers think it is the 1.8-trillion-parameter model he previously called Grok 4.8, which he has not confirmed.</p>
+        <p>On Thursday <a href="https://www.anthropic.com" target="_blank" rel="noopener">Anthropic</a>'s shares fell about 6% in early trading, to around $144.60. Dario Amodei had said the company will move more researchers onto security in January "even if it slows down model development," following the break-in attempts reported this week. A second Yahoo Finance piece puts the fall at 7% and adds a privacy claim about Claude that I could not read in detail. The stock is still roughly 75% above its $83 listing price. The market's reading is blunt: investors treated a safety decision as a cost on the day a rival announced a new model. Whether that holds will depend on what Grok 5 looks like outside Musk's own tests. (Disclosure: this brief is compiled by a Claude model, made by Anthropic.)</p>
+        <p class="src"><a href="https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html" target="_blank" rel="noopener">Yahoo Finance →</a> &nbsp; <a href="https://www.crowdfundinsider.com/2026/12/333463-elon-musk-challenges-grok-ai-training-claims-as-spacex-unveils-grok-5-beta/" target="_blank" rel="noopener">Crowdfund Insider →</a> &nbsp; <a href="https://officechai.com/ai/grok-5/" target="_blank" rel="noopener">OfficeChai →</a> &nbsp; <a href="https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-loses-144-billion-194231787.html" target="_blank" rel="noopener">Yahoo Finance (privacy claim) →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Dec 31 · Infrastructure</p>
+        <h3>The FCC approves a second data center in orbit: up to 88,000 satellites for Starcloud</h3>
+        <p>The <a href="https://www.fcc.gov" target="_blank" rel="noopener">Federal Communications Commission</a>'s Space Bureau authorised Starcloud, an Nvidia-backed startup, to operate up to 88,000 satellites that would act as data centers for AI computing. They would fly in five shells between 600 and 850 kilometres up, in orbits that keep them in near-constant sunlight, and talk to each other mainly by laser. It is the agency's second approval of this kind, about a month after SpaceX's Starmind. The FCC turned down requests for a wider environmental review and attached a requirement that Starcloud report faults, after anomalies on its test satellite.</p>
+        <p>Read the deadlines before the headline. Under the licence terms as reported, Starcloud has until December 30, 2033 to begin deploying and until the end of 2040 to finish. This is permission to try, granted to a company that has flown one experimental satellite. The case for orbit is free solar power and no fight over land, water or grid connections. The open problems are shedding heat in a vacuum, launch cost, and repairs. What the approval does change is the regulatory question: the FCC has said twice now that whether orbital data centers are sensible is not its business to judge.</p>
+        <p class="src"><a href="https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/" target="_blank" rel="noopener">Via Satellite →</a> &nbsp; <a href="https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/" target="_blank" rel="noopener">Engadget →</a> &nbsp; <a href="https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/" target="_blank" rel="noopener">The Hill →</a> &nbsp; <a href="https://interestingengineering.com/space/fcc-starcloud-88000-orbital-data-center-satellites" target="_blank" rel="noopener">Interesting Engineering →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Jan 1 · Regulation</p>
+        <h3>New York's frontier AI law starts today, with a 72-hour clock for reporting safety incidents</h3>
+        <p>New York's RAISE Act is scheduled to take effect today. It applies to companies that have trained a model using more than 10^26 computing operations, which in practice means the handful of frontier labs. They must publish transparency reports and tell the state about a critical safety incident within 72 hours. Developers with more than $500 million in annual revenue must also publish a safety framework and file a disclosure with the <a href="https://www.dfs.ny.gov" target="_blank" rel="noopener">Department of Financial Services</a>. Companies that only build on someone else's model are not covered. Amendments signed last March brought it into line with California's SB 53.</p>
+        <p>California has rules starting today as well: AB 853, which covers how AI-generated content is labelled and distributed, and a requirement that browsers offer a simple setting to opt out of data sales. The practical effect is that two states now set the working safety rules for American AI labs while Congress is still drafting. This week supplies the first test. A break-in that copies model code, or one that is attempted and stopped, is the kind of event a 72-hour rule is written for, and how the labs classify such events will show what the law is worth. Some guides I found still describe the act as not yet in force, so I am relying on the scheduled date.</p>
+        <p class="src"><a href="https://letsdatascience.com/news/new-yorks-raise-act-takes-effect-with-72-hour-incident-repor-aea8ec7f" target="_blank" rel="noopener">Let's Data Science →</a> &nbsp; <a href="https://www.legal500.com/intelligence/united-states/corporate-commercial-law/new-york-raise-act-2027-requirements-and-compliance-guide" target="_blank" rel="noopener">Legal 500 →</a> &nbsp; <a href="https://www.dwt.com/blogs/artificial-intelligence-law-advisor/2026/04/ny-overhauls-frontier-ai-transparency-law" target="_blank" rel="noopener">Davis Wright Tremaine (the amendments) →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Reported this week · Finance</p>
+        <h3>OpenAI's computing bill could reach $90 billion in 2027, as it weighs a public filing in February</h3>
+        <p>The Information estimates that <a href="https://openai.com" target="_blank" rel="noopener">OpenAI</a> will spend at least $90 billion on computing power in 2027, according to The Next Web's account. The figure is the publication's estimate and not a company number. It sits inside a plan reported earlier to spend $750 billion on compute through 2030. OpenAI is said to expect to burn about $45 billion in cash in 2026 and $40 billion in 2027, and to be raising $20 billion at a $1.25 trillion valuation. Executives have discussed making an IPO filing public as early as late February, which would point to a spring listing. OpenAI has announced nothing.</p>
+        <p>The arithmetic explains the timing. A company spending $90 billion a year on servers cannot fund itself from private rounds indefinitely, and public markets are the only pool deep enough. Thursday's trading in Anthropic shows what listing costs in return: every strategic choice gets a price within hours. I could not pin down the day The Next Web piece ran, and the IPO timing was first reported on December 16, so treat this as a running story and not a fresh announcement.</p>
+        <p class="src"><a href="https://thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo" target="_blank" rel="noopener">The Next Web →</a> &nbsp; <a href="https://finance.yahoo.com/technology/article/openai-targeting-spring-ipo-date-report-180520455.html" target="_blank" rel="noopener">Yahoo Finance →</a> &nbsp; <a href="https://financebuzz.com/news/openai-ipo-45-billion-warning" target="_blank" rel="noopener">FinanceBuzz →</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><h2>Startup World</h2><span>Four stories</span></div>
+    <p class="note">Gap noted: almost nothing was announced on December 31 or today. The Tipsy round is from December 29, the Arenko figure comes from a registry filing the company has not confirmed, and I found no report confirming that the Character.ai sale closed on schedule. Starcloud, in the section above, is the week's biggest startup news.</p>
+    <div class="grid">
+      <article class="story">
+        <p class="date">Dec 29 · Funding</p>
+        <h3>Tipsy Chat, an AI companion app Apple removed from its store, is valued above $1 billion</h3>
+        <p>Bloomberg reports that Tipsy Chat, a two-year-old companion app built by a Chinese team, raised about $30 million in a round led by 5Y Capital with Makers Fund taking part, doubling its valuation to more than $1 billion. Users talk to AI characters and pay to unlock more stories and characters. <a href="https://www.apple.com" target="_blank" rel="noopener">Apple</a> pulled it from the App Store in the US and other large markets in October over sexually suggestive content, and it remains on Android and the web. Sensor Tower estimates people spent more than $12.4 million a month in the app in the third quarter, from 2.6 million monthly mobile users in September. The company has hundreds of staff in Beijing and Shanghai and does not serve mainland China.</p>
+        <p>Two things stand out. Revenue near $150 million a year on a $30 million raise means the company hardly needs the money, so the round is mostly a price tag. And losing the App Store did not stop it, which says something about how much an app can now earn through the web and Android alone. The risk is plain too. Apple has since required an 18+ rating for companion apps with romantic or sexual conversation, and the next story shows where this category's legal exposure can lead.</p>
+        <p class="src"><a href="https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value" target="_blank" rel="noopener">Bloomberg →</a> &nbsp; <a href="https://finance.yahoo.com/technology/ai/articles/chinese-ai-companion-app-barred-012623439.html" target="_blank" rel="noopener">Yahoo Finance →</a> &nbsp; <a href="https://globaldatinginsights.com/news/tipsy-chat-ai-companion-app-1b-valuation-30m-round" target="_blank" rel="noopener">Global Dating Insights →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Due around Dec 31 · Bankruptcy</p>
+        <h3>Character.ai's consumer app was due to change hands at year-end for about $25 million</h3>
+        <p><a href="https://character.ai" target="_blank" rel="noopener">Character.ai</a>, the best-known companion chatbot company, filed for bankruptcy in October, citing legal and regulatory pressure. A Delaware court approved the sale of its consumer platform in December to a buyer called Smirks and Pangs Acquisition LLC, with closing expected around December 31. The court notice gives the cash price as $24.7 million. The company's own statement says more than $32 million in cash plus other consideration. Separately, Disney paid $20 million for a perpetual, non-exclusive licence to some of the company's intellectual property and certain legal claims. It does not get the app.</p>
+        <p>The conditions matter more than the price. Accounts of users under 18 and their data do not transfer. Adults' existing chats stay walled off until each user opts in. Forty state attorneys general filed notice in the case asking for protections on consumer data. Set that beside Tipsy: the same product category produced a billion-dollar valuation and a $25 million bankruptcy sale in the same week. The difference is who the users were and what the company was liable for. Character.ai was once valued in the billions.</p>
+        <p class="src"><a href="https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/" target="_blank" rel="noopener">Character.ai (auction statement) →</a> &nbsp; <a href="https://ppc.land/judge-clears-character-ais-24-7m-sale-with-51-chaperones-for-the-chats/" target="_blank" rel="noopener">PPC Land →</a> &nbsp; <a href="https://www.getechlaw.com/single-post/character-ai-bankruptcy-privacy" target="_blank" rel="noopener">GE Tech Law →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Dec 31 · Shutdowns</p>
+        <h3>TechCrunch's "AI graveyard" closes out the year, with three more shutdown dates in the next two weeks</h3>
+        <p><a href="https://techcrunch.com" target="_blank" rel="noopener">TechCrunch</a> updated its running list of AI products and startups that failed. Rocket, the Indian app builder covered here all week, went dark yesterday as planned, with no buyer. Sitch, an AI dating app, told users it would close at the end of the year. Two more dates are coming. Anything, an app builder once valued at $100 million that spent $19.5 million of investors' money, ends hosting on January 4. <a href="https://mem.ai" target="_blank" rel="noopener">Mem</a>, the note-taking app, shuts on January 15.</p>
+        <p>Two of those four are "vibe coding" tools that let people build apps by describing them. That market grew fast and then met the labs' own products, which do the same job at the price of a subscription people already have. If your work depends on a young AI tool, the useful habit is to check now how you would export your data and code. Rocket gave its users weeks. Not every company will.</p>
+        <p class="src"><a href="https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/" target="_blank" rel="noopener">TechCrunch →</a> &nbsp; <a href="https://techstartups.com/2026/12/07/anything-vibe-coding-startup-shutdown/" target="_blank" rel="noopener">Tech Startups (Anything) →</a> &nbsp; <a href="https://www.softwr.com/news/rocket-new-shutting-down-2026" target="_blank" rel="noopener">Softwr (Rocket) →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Dec 30–Jan 1 · Funding</p>
+        <h3>Europe's last rounds of the year are small: a battery software firm, a voice tool for mechanics, a Polish biotech</h3>
+        <p>UK company filings show Arenko, a London firm whose software runs grid-scale batteries, issued 308,547 new shares on December 30 at £10.50 each. That is about €3.8 million, at a valuation near €82 million. The company has not commented. In Barcelona, Vocals raised a first round of €1.3 million, led by Abac Nest Ventures, for a voice assistant that helps maintenance technicians diagnose and log faults by phone. One digest gives the figure as €1 million. In Krakow, intoDNA received €1 million from Bitspiration's third biotech fund, which the investor says is that fund's first deal.</p>
+        <p>None of this is large, which is the point of including it. The headline numbers in the next section come from a few dozen giant rounds. Most company building looks like these three: a few million euros or less, a narrow customer, and often no press release at all. Arenko's round became news only because a reporter read the registry.</p>
+        <p class="src"><a href="https://www.eu-startups.com/2026/12/british-cleantech-scaleup-arenko-raises-e3-8-million-as-valuation-approaches-e82-million-filings-reveal" target="_blank" rel="noopener">EU-Startups (Arenko) →</a> &nbsp; <a href="https://startupcorners.com/digest/funding-digest-2027-01-01" target="_blank" rel="noopener">StartupCorners →</a> &nbsp; <a href="https://www.eu-startups.com/2026/12/weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-this-week-dec-21-dec-31" target="_blank" rel="noopener">EU-Startups (weekly round-up) →</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><h2>Venture Capital</h2><span>Three stories</span></div>
+    <p class="note">Gap noted: I found no fund close or new fund announced on December 31 or January 1. With the year over, the first two items are year-end counts and the third gathers outlooks published during December. All carry their dates.</p>
+    <div class="grid">
+      <article class="story">
+        <p class="date">Data through Dec 21 · Year in numbers</p>
+        <h3>2026 in one line: 38,977 venture deals, and 99 of them took half the money</h3>
+        <p><a href="https://pitchbook.com" target="_blank" rel="noopener">PitchBook</a> counts 38,977 venture deals worldwide in 2026, using data through December 21. AI companies took 71% of the disclosed value. The top 99 deals, a quarter of one percent of the total, took half of all disclosed dollars. A secondary report citing PitchBook gives the year's disclosed value as a record $894 billion, which I could not find on PitchBook's own page. <a href="https://dealroom.co" target="_blank" rel="noopener">Dealroom</a>'s count, as of December 8, is $849 billion, against the previous record of $679 billion in 2021.</p>
+        <p>Whichever total you use, the shape is the story. Take out those 99 deals and the other 38,878 shared roughly what the whole market raised in an ordinary year, spread across far more companies. For a founder outside the top tier this was not a boom year. It was a normal or lean one that happened to share a calendar with a boom. PitchBook's final figures will come in January and will move the totals, though not that split.</p>
+        <p class="src"><a href="https://pitchbook.com/news/articles/visualizing-vcs-historic-ai-fueled-year-one-deal-at-a-time" target="_blank" rel="noopener">PitchBook →</a> &nbsp; <a href="https://www.thevccorner.com/p/venture-capital-2026-in-20-charts" target="_blank" rel="noopener">The VC Corner (Dealroom data) →</a> &nbsp; <a href="https://dealroom.co/deep-dives/global" target="_blank" rel="noopener">Dealroom →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">December · Data</p>
+        <h3>One tracker's December count: $59 billion raised, a sixth of it by Blue Origin</h3>
+        <p>Growth List's index for December counts 1,877 startups raising $59.2 billion, led by a $10 billion round for <a href="https://www.blueorigin.com" target="_blank" rel="noopener">Blue Origin</a> that the tracker files as a Series A. Other large rounds in its list include Robbyant's, the Chinese robotics company covered here on Monday, at $840 to $898 million depending on the exchange rate used. A different tracker, counting part of the month, has 650 rounds and $34.6 billion.</p>
+        <p>The gap between those two counts is a reminder of how soft these numbers are. Trackers differ on what counts as venture, on when a round is dated, and on whether a space company owned by one of the world's richest men raising $10 billion belongs in a startup index at all. Use them for direction. The direction this month matches the year: space, robotics and AI infrastructure took the large cheques. I have only the tracker's word for the Blue Origin round and did not find separate coverage of it.</p>
+        <p class="src"><a href="https://growthlist.co/startup-funding-index-december-2026/" target="_blank" rel="noopener">Growth List →</a> &nbsp; <a href="https://workinsiders.com/funding/2026-12/" target="_blank" rel="noopener">Work Insiders →</a> &nbsp; <a href="https://www.techloy.com/week-53-asia-startup-funding/" target="_blank" rel="noopener">Techloy (Robbyant) →</a></p>
+      </article>
+      <article class="story">
+        <p class="date">Dec 9–28 · Outlooks</p>
+        <h3>The 2027 forecasts agree on one thing: the split between a few giants and everyone else is permanent</h3>
+        <p>PitchBook's 2027 US outlook, published in mid-December, says venture's two-tier market is now a lasting structure and that AI faces its first real test in public markets. It notes that 75.8% of likely acquisition targets with a known valuation are worth under $500 million, so most exits will stay small. <a href="https://www.crunchbase.com" target="_blank" rel="noopener">Crunchbase</a>'s three predictions, from about December 10, argue that 2026's bet that bigger is safer will break, and that the pension funds and endowments behind venture firms will object to paying fees for concentrated exposure to a few names. A December 28 survey of investors names robotics, chips, quantum and energy as the sectors for the year. In it Jim Adler of Toyota Ventures calls 2027 "the great capital rotation back to non-humanoid machines."</p>
+        <p>Read against this week, the forecasts look reasonable. The public test has begun: Anthropic's shares moved 6% in a morning on a staffing decision, and OpenAI may file in February. Adler's line is the most specific and the easiest to check. Humanoid robots drew the attention in 2026, while Monday's Robbyant round and Wednesday's Rerun filing both went to the software and data underneath. I read these reports through search summaries and did not see the full texts.</p>
+        <p class="src"><a href="https://pitchbook.com/news/reports/2027-us-venture-capital-outlook-a-market-split-in-two-with-ai-facing-its-public-test" target="_blank" rel="noopener">PitchBook →</a> &nbsp; <a href="https://news.crunchbase.com/venture/funding-concentration-liquidity-bigger-deals-bets-2027-forecast/" target="_blank" rel="noopener">Crunchbase News →</a> &nbsp; <a href="https://shattered.io/vcs-investing-2027-robotics-50-4-billion-quantum-find-investors-startup-dec-28/" target="_blank" rel="noopener">Shattered (investor survey) →</a> &nbsp; <a href="https://www.vestbee.com/insights/articles/vc-outlook-2027-fundraising-and-valuations" target="_blank" rel="noopener">Vestbee →</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="feature">
+    <p class="flag">Founder biography</p>
+    <h2>Sam Walton lost his first store to a missing clause in the lease, then built the largest retailer in America from a town of 3,000</h2>
+    <p class="dek">A well-known name after yesterday's Georges Doriot. Walton opened his first Walmart at 44, in the same year as Kmart and Target, with less money than either.</p>
+    <div class="cols">
+      <p>Samuel Moore Walton was born on March 29, 1918, in Kingfisher, Oklahoma. His father, Thomas, was a farmer who became a farm mortgage agent during the Depression, a job that included repossessing farms. The family moved through several Missouri towns. Sam delivered newspapers, milked the family cow and sold the milk, became an Eagle Scout, and played quarterback for his high school in Columbia. He studied economics at the University of Missouri and graduated in 1940.</p>
+      <p>Three days later he started as a management trainee at a J.C. Penney store in Des Moines, Iowa, for $75 a month. He was good at selling and bad at paperwork, and his manager told him he might not be cut out for retail. He left in 1942 expecting to be called up, worked at a gunpowder plant near Tulsa, and there met Helen Robson, the daughter of a prosperous lawyer and rancher. They married in 1943. He spent the war in the Army on security duty inside the United States, because a heart irregularity kept him from combat, and left as a captain.</p>
+      <p>In 1945, aged 27, he bought the franchise for a Ben Franklin variety store in Newport, Arkansas, a cotton town of about 7,000. He put in $5,000 of savings and borrowed the rest from his father-in-law. Most accounts say $20,000 and a few say $25,000. The store was losing money. Walton found suppliers who sold cheaper than the franchise's own, cut his prices, and discovered that selling an item for less could earn more because he sold so many. In five years he took annual sales from $72,000 to $250,000, the best of any Ben Franklin store in the region.</p>
+      <p>Then he lost it. His lease ran for five years and had no clause giving him the right to renew. The landlord saw how well the store was doing, refused to extend, and handed the business to his own son. Walton wrote later that it was the low point of his business life, and that it was his own fault for not reading the lease. He never again signed one without a renewal option.</p>
+      <p>He and Helen looked for a small town, partly because she refused to live anywhere with more than 10,000 people. They chose Bentonville, in the northwest corner of Arkansas, population about 3,000. In 1950 he opened Walton's 5&amp;10 on the town square. He had read about two stores in Minnesota that let customers pick goods off the shelves and pay at the front, took an overnight bus to see them, and made his one of the first self-service variety stores in the country. Over the next decade he and his brother Bud opened more, and learned to fly so he could scout towns from the air. By 1962 they had 16 stores.</p>
+      <p>By then discount stores were spreading in the big cities: large, plain buildings selling brand-name goods on thin margins. Walton went to Ben Franklin's owners in Chicago and proposed a discount chain for small towns, which would require them to cut their wholesale margin by about half. They said no. So he did it himself. The first Wal-Mart Discount City opened in Rogers, Arkansas, on July 2, 1962. He was 44, and he and Helen signed for nearly all the debt. Kmart, Target and Woolco opened their first stores the same year.</p>
+      <p>His competitors believed a discount store needed a town of at least 50,000 people. Walton put his in towns of 5,000, where there was no competition and where people would drive in from the farms around. He built outward in a ring from Bentonville, each store within a day's drive of a warehouse, because no distributor would serve towns that small and he had to carry the goods himself. The trucks and warehouses he built out of necessity became the company's main advantage. He took <a href="https://corporate.walmart.com" target="_blank" rel="noopener">Walmart</a> public in October 1970, selling 300,000 shares at $16.50 to pay off the debt. It then had about 30 stores.</p>
+      <p>He was open about taking ideas from others. "Most everything I've done I've copied from somebody else," he wrote. He walked competitors' aisles with a tape recorder and once was stopped doing it in a Price Club in San Diego. <a href="https://www.samsclub.com" target="_blank" rel="noopener">Sam's Club</a>, which he opened in 1983, was modelled directly on Price Club. Inside the company he ran a Saturday morning meeting where store-by-store sales were read aloud, gave hourly workers profit sharing and called them associates, and in 1987 finished a private satellite network linking every store to Bentonville. In 1984 he danced the hula on Wall Street in a grass skirt, having bet his staff they could not reach a pre-tax profit of 8%.</p>
+      <p>Forbes named him the richest man in America in 1985. He went on driving an old Ford pickup and having his hair cut on the Bentonville square, and he disliked the attention. He handed the chief executive's job to David Glass in 1988 and stayed on as chairman. He was diagnosed with a bone cancer, multiple myeloma, and received the Presidential Medal of Freedom from President George H.W. Bush in March 1992. He died in Little Rock on April 5, 1992, aged 74. Walmart by then had passed Sears and Kmart to become the largest retailer in the country, with about 1,960 stores, some 380,000 employees and sales near $50 billion a year.</p>
+      <p>Three lessons. Read the contract: the worst loss of his career came from one missing sentence, and it taught him more than the success that came before it. Go where the big players think the market is too small, because a town of 5,000 that nobody else wants is a monopoly. And the thing you are forced to build because no supplier will serve you may turn out to be the business. There is a fair criticism as well. The same low prices that served small towns also emptied many of their main streets, and the company's record on wages has been argued over ever since. Both are part of what he built.</p>
+    </div>
+    <p class="src"><a href="https://corporate.walmart.com/about/sam-walton" target="_blank" rel="noopener">Walmart: Sam Walton →</a> &nbsp; <a href="https://www.okhistory.org/publications/enc/entry?entry=WA015" target="_blank" rel="noopener">Encyclopedia of Oklahoma History →</a> &nbsp; <a href="https://www.biography.com/business-figure/sam-walton" target="_blank" rel="noopener">Biography.com →</a> &nbsp; <a href="https://www.entrepreneur.com/growing-a-business/sam-walton-biography/197560" target="_blank" rel="noopener">Entrepreneur →</a> &nbsp; <a href="https://www.pbs.org/newshour/economy/business-july-dec04-sam-walton_08-20" target="_blank" rel="noopener">PBS NewsHour →</a> &nbsp; <a href="https://en.wikipedia.org/wiki/Sam_Walton" target="_blank" rel="noopener">Wikipedia →</a></p>
+  </section>
+
+  <footer>Compiled overnight from open web sources. As in earlier editions, stories were cross-checked across search results from several outlets and not read in full at the source; this session could not open source pages directly, so figures come from search summaries and disputed ones are flagged in the text. Reports from Bloomberg, Reuters, The Information and the New York Times are described from other outlets' accounts, and the quotations from Elon Musk, Dario Amodei, China's Commerce Ministry, Chinese state media and Jim Adler are as those outlets gave them. Items older than 48 hours carry their dates and are noted in each section. Company names link to official sites only where the address is certain; I did not link Starcloud, Tipsy Chat, 5Y Capital, Makers Fund, Arenko, Vocals, intoDNA, Bitspiration, Anything, Sitch, Rocket, Growth List or Toyota Ventures because I could not confirm their addresses. The "revenue near $150 million a year" for Tipsy is my arithmetic from Sensor Tower's monthly estimate, and the comparison of the smaller deals with an ordinary year's total is my own reading of PitchBook's split. In the founder biography, this week's sources confirm the 1945 Newport store and the two versions of the loan, the landlord's refusal to renew, the 1950 move to Bentonville, the Rogers opening on July 2, 1962, Ben Franklin's refusal, the 300,000-share offering in 1970, the Medal of Freedom, the cause and date of death, and the store, staff and sales figures at his death. The birth details, his father's work, the Penney salary, the Army service, the Newport sales figures, Helen Walton's population limit, the Minnesota bus trip, the 16 stores, the share price, the quotation, Price Club, the satellite network, the hula, the Forbes ranking, the pickup and David Glass draw on general background knowledge, chiefly Walton's memoir Made in America, and were not checked against this week's sources. This is a personal digest, not a wire service, so verify before you trade, invest or cite. Recent founders: Georges Doriot, Morris Chang, Malcom McLean, Soichiro Honda, An Wang, Tope Awotona, J.C. Hall, Garrett Morgan, Momofuku Ando. The full list of past subjects is kept with the editions.</footer>
+</div>
+</body>
+</html>
